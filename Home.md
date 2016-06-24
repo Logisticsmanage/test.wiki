@@ -6,6 +6,7 @@ Welcome to the test wiki!
 ### 三级标题
 
 表格使用
+
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
