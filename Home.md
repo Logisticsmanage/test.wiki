@@ -27,3 +27,6 @@ Welcome to the test wiki!
 *this*
 
 ***
+
+`public class MainActivity{
+}`
