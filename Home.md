@@ -1,2 +1,6 @@
 Welcome to the test wiki!
-||tab1|tab2|tab3|tab4||
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
